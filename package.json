@@ -1,0 +1,19 @@
+{
+  "name": "cloudflare-captcha",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Tampermonkey userscript to detect Cloudflare Turnstile/challenge indicators and show a local alert",
+  "scripts": {
+    "build:preview": "node build.js preview",
+    "build:release": "node build.js release"
+  },
+  "keywords": [
+    "tampermonkey",
+    "userscript",
+    "cloudflare",
+    "turnstile",
+    "captcha"
+  ],
+  "author": "parhamghahremani",
+  "license": "MIT"
+}

@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Local backups and snapshots (kept local, not pushed)
+backups/
+!backups/imported-original/
+
+# Build candidates and temporary files
+*.tmp
+*.temp
+
+# OS/Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE/Editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test artifacts
+test-results/
+playwright-report/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Browser profiles and data
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+profiles/
+cookies/
+session/
+
+# Generated files that should not be tracked
+dist/*.map
